@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+streamlit
+notebook
+mlflow
+matplotlib
+python-box
+tqdm
+pytest
